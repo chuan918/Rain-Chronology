@@ -20,19 +20,21 @@
 
 于是我做了**雨幕时序**。在世界时钟里，我把伦敦留给了星锑。有时看一眼当地时间，竟也会想，离开播还有多久？
 
-至于下一场「暴雨」，这次由你来定。倒数三秒，六支辉光管一起闪了三次，雨滴从屏幕底部升起。轻触平衡伞，雨声停了，伞面慢慢展开。
+至于下一场「暴雨」，这次由你来定。倒数三秒，六支辉光管一起闪了三次，雨滴从屏幕底部升起。轻触平衡伞，雨声和音乐一起停下，伞面随即展开。
 
 这是我做的《重返未来：1999》非官方 Android 同人时钟。免费、无广告、无内购，装好就能离线用。上面的便条是我为这只钟写的小故事。
 
-## 下载 1.0
+## 下载 1.1
 
-**[夸克网盘 · xz6R](https://pan.quark.cn/s/14b72f47246f?pwd=xz6R)**　｜　**[百度网盘 · 1999](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　｜　**[GitHub 直接下载 APK](https://github.com/chuan918/Rain-Chronology/releases/download/v1.0/Amber-Clock-1.0.apk)**
+**[GitHub 直接下载 APK](https://github.com/chuan918/Rain-Chronology/releases/download/v1.1/Amber-Clock-1.1.apk)**　｜　[更新日志](CHANGELOG.md)　｜　[SHA-256 校验文件](https://github.com/chuan918/Rain-Chronology/releases/download/v1.1/Amber-Clock-1.1.sha256)
 
-手机只需下载 **Amber-Clock-1.0.apk**，约 99.6 MB。网盘链接旁边是提取码。[百度网盘校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（1999）可选，校验方法见[安装指南](docs/GUIDE.md)。请别花钱买。
+下载 **Amber-Clock-1.1.apk**（约 97.4 MB）即可覆盖安装 1.0。安装和校验方法见[安装指南](docs/GUIDE.md)。免费使用，请别花钱买。
+
+旧版 1.0 网盘下载　**[夸克网盘 · xz6R](https://pan.quark.cn/s/14b72f47246f?pwd=xz6R)**　｜　**[百度网盘 · 1999](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　｜　[百度网盘校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（1999）
 
 - **Android 8.0 及以上**可尝试安装。不同桌面和省电策略会影响小组件、悬浮窗和后台提醒。
 - **华为手机**先看「设置 → 关于手机」。能直接安装 APK 的鸿蒙 4.x 机型可以尝试。**原生鸿蒙 5 及以上暂未适配**，没有鸿蒙桌面卡片。[华为用户请先看这里](docs/PHONES.md#华为)
-- 暂无 iOS 版。1.0 没有完成各品牌真机验证，请按自己的机型查看[桌面添加与后台设置](docs/PHONES.md)。
+- 暂无 iOS 版。1.1 尚未完成各品牌真机验证，请按自己的机型查看[桌面添加与后台设置](docs/PHONES.md)。
 
 ## 先看看它长什么样
 
@@ -40,7 +42,7 @@
 | :---: | :---: | :---: | :---: |
 | [![桌面时钟与六位辉光管](docs/home.png)](docs/home.png) | [![小时、分钟和秒的加减键](docs/set-time.png)](docs/set-time.png) | [![五分钟计时器](docs/timer.png)](docs/timer.png) | [![世界时钟日期页](docs/date.png)](docs/date.png) |
 
-上面是开发期间保存的应用截图，点开可看大图。世界时钟后来加入了角色卡面、衣着和图鉴，1.0 的布局会有变化。
+上面是开发期间保存的应用截图，点开可看大图。世界时钟后来加入了角色卡面、衣着和图鉴，新版布局会有变化。
 
 ## 那只钟后来去了哪儿？
 
@@ -107,7 +109,7 @@
 > 还差三秒的时候，窗玻璃上的水珠开始往上爬。<br>
 > 我替您撑开了伞。最后那三秒，我们听完了。
 
-倒计时可以精确到秒。最后三秒，辉光管整排闪烁。归零后先是雨声，随后响起《帕格尼尼：柔美如歌》。轻触画面，音乐停下，平衡伞慢慢展开，在屏幕上再停两秒。
+倒计时可以精确到秒。最后三秒，辉光管整排闪烁。归零时，雨声和《叠子对望》同时响起。轻触画面，声音停下，平衡伞在约 0.8 秒内展开，再停留两秒。想换一首歌，去 **计时器 → 暴雨提醒 → 更换音乐**。
 
 想现在就听一场雨，去 **计时器 → 暴雨提醒 → 试听与预览**。记得先调低一点闹钟音量。
 
