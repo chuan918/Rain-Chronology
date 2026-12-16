@@ -1,0 +1,19 @@
+# Only publish documentation and issue forms.
+/*
+!/.gitignore
+!/README.md
+!/CREDITS.md
+!/PRIVACY.md
+!/CHANGELOG.md
+!/docs/
+/docs/*
+!/docs/GUIDE.md
+!/docs/header.svg
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/bug.yml
+!/.github/ISSUE_TEMPLATE/idea.yml
+!/.github/ISSUE_TEMPLATE/rights.yml
+!/.github/ISSUE_TEMPLATE/config.yml

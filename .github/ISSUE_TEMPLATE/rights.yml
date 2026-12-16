@@ -1,0 +1,20 @@
+name: 署名或素材使用反馈
+description: 提交署名更正、素材使用异议或下架请求
+title: "[素材] "
+body:
+  - type: markdown
+    attributes:
+      value: "这是公开页面。请勿附身份证明、授权书、私人联系方式或未公开作品。"
+  - type: input
+    id: location
+    attributes:
+      label: 涉及版本、界面或文档位置
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: 涉及的素材和希望采取的措施
+      description: 如有公开的出处或署名说明，可提供链接。
+    validations:
+      required: true

@@ -1,0 +1,28 @@
+name: 反馈故障
+description: 记录时钟、桌面、提醒或显示异常
+title: "[故障] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的内容公开可见。请遮挡通知、个人背景、账号和设备序列号。"
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号、系统及应用版本
+      placeholder: "例如 小米 14 / Android 15 / 雨幕时序 1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的功能
+      options: [桌面小组件, 全屏时钟, 世界时钟与角色, 计时器与逆雨, 番茄钟, 悬浮窗, 安装更新, 其他]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤和实际表现
+      description: "请说明操作、预期结果和实际结果。计时问题请补充是否锁屏、是否开启省电模式及相关权限。"
+    validations:
+      required: true

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Rain Chronology — 19:99">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#0c171d"/><stop offset=".58" stop-color="#233033"/><stop offset="1" stop-color="#11171d"/></linearGradient>
+    <linearGradient id="glass"><stop stop-color="#473835"/><stop offset=".09" stop-color="#211e20"/><stop offset=".18" stop-color="#493733"/><stop offset=".34" stop-color="#241f20"/><stop offset=".85" stop-color="#19191d"/><stop offset="1" stop-color="#55392b"/></linearGradient>
+    <pattern id="rain" width="131" height="181" patternUnits="userSpaceOnUse"><path stroke="#8eb7b8" opacity=".15" d="M11 6l-4 51m75 33-5 66m-23-133-2 26m53 109-1 13m-73-67-2 19"/></pattern>
+    <pattern id="mesh" width="10" height="16" patternUnits="userSpaceOnUse"><path d="M0 0l5 3v5l-5 3v5m10-16L5 3m0 5 5 3v5" stroke="#cb8152" stroke-width=".65" opacity=".35" fill="none"/></pattern>
+    <filter id="light" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+    <g id="tube"><rect width="100" height="174" rx="39" fill="url(#glass)" stroke="#af885f"/><rect x="8" y="10" width="84" height="141" rx="31" fill="url(#mesh)"/><path d="M10 64V41Q10 12 44 8" stroke="#ffe0ae" opacity=".42" fill="none"/><path fill="#100f12" stroke="#987556" d="M5 152h90v17H5z"/><path stroke="#99724a" d="M8 158h84"/></g>
+    <path id="digits" d="M26 60l26-25v88m-22 0h44 M190 68c0 37-54 35-54-3s54-43 54-4v32q0 33-26 33-15 0-23-13 M319 68c0 37-54 35-54-3s54-43 54-4v32q0 33-26 33-15 0-23-13 M432 68c0 37-54 35-54-3s54-43 54-4v32q0 33-26 33-15 0-23-13 M227 59v2m0 38v2"/>
+  </defs>
+  <rect width="1200" height="300" fill="url(#sky)"/><rect width="1200" height="300" fill="url(#rain)"/>
+  <path fill="none" stroke="#be9a61" stroke-opacity=".67" d="M20 20h1160v260H20z M64 211h502"/>
+  <g fill="#d8b275" font-family="Georgia,serif"><text x="62" y="85" font-size="19" letter-spacing="6">TIMEKEEPER   /   VOL. 01</text><text x="59" y="169" font-style="italic" font-size="72" fill="#fff0d5">Rain Chronology</text><text x="64" y="244" font-size="16" letter-spacing="4">ANDROID   ·   OFFLINE   ·   FAN PROJECT</text></g>
+  <g transform="translate(669 65)"><use xlink:href="#tube"/><use xlink:href="#tube" x="113"/><use xlink:href="#tube" x="242"/><use xlink:href="#tube" x="355"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><use xlink:href="#digits" stroke="#ff5509" stroke-width="15" filter="url(#light)"/><use xlink:href="#digits" stroke="#ff6723" stroke-width="7"/><use xlink:href="#digits" stroke="#ffe19a" stroke-width="2.8"/></g></g>
+</svg>

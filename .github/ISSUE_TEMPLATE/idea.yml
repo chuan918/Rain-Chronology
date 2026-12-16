@@ -1,0 +1,11 @@
+name: 提出建议
+description: 分享你想改善的使用场景
+title: "[建议] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你想在什么场景下使用？
+      description: 讲讲当前用起来不方便的地方，以及希望看到的变化。
+    validations:
+      required: true
