@@ -10,7 +10,11 @@
 
 ## 获取应用
 
-**1.0 已完成本地构建，尚未开放公开下载。** 确认素材使用范围后，会在这里提供国内网盘入口，并在 GitHub Releases 同步版本说明和校验文件。请勿购买他人转售的安装包。
+**[百度网盘下载 1.0 APK](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　提取码 `1999`　·　[GitHub Releases](https://github.com/chuan918/Rain-Chronology/releases/latest)
+
+手机安装只需下载 **Amber-Clock-1.0.apk**。本应用免费，请勿购买转售的安装包。
+
+[百度网盘下载 SHA-256 校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（提取码 `1999`）。校验文件用于检查 APK 是否完整，与[版本记录](CHANGELOG.md)中的摘要一致即可，无需安装。
 
 | 运行环境 | 安装文件 | 大小 |
 | --- | --- | --- |
