@@ -12,6 +12,11 @@ body:
       placeholder: "例如 小米 14 / Android 15 / 雨幕时序 1.0"
     validations:
       required: true
+  - type: input
+    id: launcher
+    attributes:
+      label: 桌面名称和系统版本号（如涉及桌面组件）
+      placeholder: "例如 系统桌面 / HyperOS 2，能添加，锁屏后没有恢复"
   - type: dropdown
     id: area
     attributes:
