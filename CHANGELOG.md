@@ -2,6 +2,14 @@
 
 [返回主页](README.md)
 
+## 1.1.1 · 雨幕时序
+
+[下载 1.1.1](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.1.1) · 可覆盖安装 1.0 或 1.1
+
+- 修复桌面小组件在「自定义内容」模式下只显示空灯管、不显示数字的问题。
+
+APK SHA-256 `AD84948441AD860B3A68FFB185C56DCC82D034415B1E27B9C8BEE25A35C9BCDB`
+
 ## 1.1 · 雨幕时序
 
 [下载 1.1](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.1) · 可覆盖安装 1.0
