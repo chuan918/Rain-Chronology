@@ -24,17 +24,17 @@
 
 这是我做的《重返未来：1999》非官方 Android 同人时钟。免费、无广告、无内购，装好就能离线用。上面的便条是我为这只钟写的小故事。
 
-## 下载 1.2
+## 下载 1.2.2
 
-**[GitHub 直接下载 APK](https://github.com/chuan918/Rain-Chronology/releases/download/v1.2/Amber-Clock-1.2.apk)**　｜　[更新日志](CHANGELOG.md)　｜　[SHA-256 校验文件](https://github.com/chuan918/Rain-Chronology/releases/download/v1.2/Amber-Clock-1.2.sha256)
+**[GitHub 直接下载 APK](https://github.com/chuan918/Rain-Chronology/releases/download/v1.2.2/Amber-Clock-1.2.2.apk)**　｜　[更新日志](CHANGELOG.md)　｜　[SHA-256 校验文件](https://github.com/chuan918/Rain-Chronology/releases/download/v1.2.2/Amber-Clock-1.2.2.sha256)
 
-下载 **Amber-Clock-1.2.apk**（约 97.4 MB）即可覆盖安装 1.0、1.1 或 1.1.1。安装和校验方法见[安装指南](docs/GUIDE.md)。免费使用，请别花钱买。
+下载 **Amber-Clock-1.2.2.apk**（约 97.4 MB）即可覆盖安装 1.0、1.1、1.1.1 或 1.2。安装和校验方法见[安装指南](docs/GUIDE.md)。免费使用，请别花钱买。
 
 旧版 1.0 网盘下载　**[夸克网盘 · xz6R](https://pan.quark.cn/s/14b72f47246f?pwd=xz6R)**　｜　**[百度网盘 · 1999](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　｜　[百度网盘校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（1999）
 
 - **Android 8.0 及以上**可尝试安装。不同桌面和省电策略会影响小组件、悬浮窗和后台提醒。
 - **华为手机**先看「设置 → 关于手机」。能直接安装 APK 的鸿蒙 4.x 机型可以尝试。**原生鸿蒙 5 及以上暂未适配**，没有鸿蒙桌面卡片。[华为用户请先看这里](docs/PHONES.md#华为)
-- 暂无 iOS 版。1.2 尚未完成各品牌真机验证，请按自己的机型查看[桌面添加与后台设置](docs/PHONES.md)。
+- 暂无 iOS 版。1.2.2 尚未完成各品牌真机验证，请按自己的机型查看[桌面添加与后台设置](docs/PHONES.md)。
 
 ## 先看看它长什么样
 

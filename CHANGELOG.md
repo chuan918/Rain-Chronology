@@ -2,6 +2,14 @@
 
 [返回主页](README.md)
 
+## 1.2.2 · 雨幕时序
+
+[下载 1.2.2](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.2.2)
+
+- 远旅的时钟卡片标题改为纯符号 `*……%￥#@…`，保留随机跳动的辉光管数字。
+
+APK SHA-256 `BF489F8E3C8EF4E8E761F08471FA1D83553354C832854B68779E14CE06251C47`
+
 ## 1.2 · 雨幕时序
 
 [下载 1.2](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.2) · 可覆盖安装 1.0、1.1 或 1.1.1
