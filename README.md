@@ -30,7 +30,14 @@
 
 下载 **Amber-Clock-1.2.2.apk**（约 97.4 MB）即可覆盖安装 1.0、1.1、1.1.1 或 1.2。安装和校验方法见[安装指南](docs/GUIDE.md)。免费使用，请别花钱买。
 
-旧版 1.0 网盘下载　**[夸克网盘 · xz6R](https://pan.quark.cn/s/14b72f47246f?pwd=xz6R)**　｜　**[百度网盘 · 1999](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　｜　[百度网盘校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（1999）
+**1.2.2 网盘下载**　[夸克网盘](https://pan.quark.cn/s/24c6656400ce)　｜　[百度网盘](https://pan.baidu.com/s/1FbxqVE0vRZPBifZ3uh6XgQ?pwd=1999)（提取码 `1999`）
+
+<details>
+<summary>旧版 1.0 网盘下载</summary>
+
+**[夸克网盘 · xz6R](https://pan.quark.cn/s/14b72f47246f?pwd=xz6R)**　｜　**[百度网盘 · 1999](https://pan.baidu.com/s/1l9Ar4TqdAR-hMv8c6ftdSw?pwd=1999)**　｜　[百度网盘校验文件](https://pan.baidu.com/s/1WcsMOKzjVUeRPVT7pJ6Qeg?pwd=1999)（1999）
+
+</details>
 
 - **Android 8.0 及以上**可尝试安装。不同桌面和省电策略会影响小组件、悬浮窗和后台提醒。
 - **华为手机**先看「设置 → 关于手机」。能直接安装 APK 的鸿蒙 4.x 机型可以尝试。**原生鸿蒙 5 及以上暂未适配**，没有鸿蒙桌面卡片。[华为用户请先看这里](docs/PHONES.md#华为)
