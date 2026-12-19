@@ -2,6 +2,15 @@
 
 [返回主页](README.md)
 
+## 1.2 · 雨幕时序
+
+[下载 1.2](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.2) · 可覆盖安装 1.0、1.1 或 1.1.1
+
+- 世界时钟改为按国家选角色，同一时区可以添加多张角色卡。远旅新增乱码时钟。
+- 桌面时钟页去掉秒数刻度，保留日期和星期。全屏模式移除整个日期栏。
+
+APK SHA-256 `4D766691B99A665F914C6AC359F6378690B936FB320C76417561F79F00A16CFA`
+
 ## 1.1.1 · 雨幕时序
 
 [下载 1.1.1](https://github.com/chuan918/Rain-Chronology/releases/tag/v1.1.1) · 可覆盖安装 1.0 或 1.1
